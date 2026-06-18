@@ -53,10 +53,11 @@
 </details>
 
 ---
-
+<!--
 <h2 align="center">Stats</h2>
 
 <p align="center">
 <img height="250" src="https://leetcard.jacoblin.cool/DumitruDiacenco?ext=heatmap&theme=dark"/>
 <img height="250" src="https://github.r2v.ch/codewars?user=Diacenco%20Dumitru&name=true&top_languages=true&stroke=%23b362ff&theme=purple_dark"/>
 </p>
+-->
